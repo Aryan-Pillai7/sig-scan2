@@ -1,0 +1,14 @@
+[project]
+name = "sig-scan"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+service = ["py-platform-kit"]
+
+[tool.uv.sources]
+py-platform-kit = { path = "vendor/py_platform_kit-0.1.0-py3-none-any.whl" }

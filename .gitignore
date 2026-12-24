@@ -5,3 +5,5 @@ decisions.md
 __pycache__/
 *.pyc
 .env
+.pykit/
+image.tar
